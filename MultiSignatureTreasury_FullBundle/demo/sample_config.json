@@ -1,0 +1,15 @@
+{
+  "treasury_name": "DAO Core Treasury",
+  "signers": [
+    "0xSIGNER1",
+    "0xSIGNER2",
+    "0xSIGNER3"
+  ],
+  "threshold_normal": 2,
+  "threshold_emergency": 3,
+  "categories": [
+    "Operations",
+    "Marketing",
+    "Development"
+  ]
+}
